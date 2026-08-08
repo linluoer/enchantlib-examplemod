@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "enchantlib-examplemod",
+  "version": "1.0.0",
+  "name": "EnchantLib Example Mod",
+  "description": "EnchantLib 官方示例模组，展示 API 的完整用法",
+  "authors": ["liluo23"],
+  "license": "MIT",
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "enchantlib": ">=0.1.0"
+  },
+  "entrypoints": {
+    "enchantlib:enchantments": ["com.enchantlib.examplemod.ExampleModEnchantments"]
+  }
+}
