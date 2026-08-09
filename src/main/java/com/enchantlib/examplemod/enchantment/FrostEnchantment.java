@@ -15,6 +15,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
+import net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.particles.ParticleTypes;
@@ -88,6 +89,8 @@ public final class FrostEnchantment {
 		registrar.register(frost, BuiltInEvents.POST_ATTACK,
 			FrostEnchantment::onFrostAttack);
 		EnchantLibEvents.LIVING_ENTITY_TICK.register(FrostEnchantment::handleFrostVisualTick);
+		// 死亡时清除冰块:死亡后 LIVING_ENTITY_TICK 不再触发,需显式监听避免冰方块残留
+		ServerLivingEntityEvents.AFTER_DEATH.register(FrostEnchantment::onEntityDeath);
 	}
 
 	/** 反射调用 {@link Display.BlockDisplay#setBlockState(BlockState)}。 */
@@ -266,7 +269,22 @@ public final class FrostEnchantment {
 			Quaternionf rot = new Quaternionf().rotateAxis(rotAngle, ice.axis);
 			Vector3f scaleVec = new Vector3f(ice.scale, ice.scale, ice.scale);
 			setDisplayTransformation(d, new Transformation(
-				new Vector3f(0.0F, 0.0F, 0.0F), rot, scaleVec, new Quaternionf()));
+			new Vector3f(0.0F, 0.0F, 0.0F), rot, scaleVec, new Quaternionf()));
+		}
+	}
+
+	/**
+	 * 实体死亡时清除其身上的冰霜视觉。死亡后 {@link EnchantLibEvents#LIVING_ENTITY_TICK}
+	 * 不再为该实体触发,需在此显式清除避免冰方块展示实体残留。
+	 */
+	private static void onEntityDeath(LivingEntity entity, net.minecraft.world.damagesource.DamageSource source) {
+		IceVisual visual = FROST_VISUALS.remove(entity.getUUID());
+		if (visual != null) {
+			for (IceDisplay ice : visual.displays) {
+				if (!ice.display.isRemoved()) {
+					ice.display.discard();
+				}
+			}
 		}
 	}
 }

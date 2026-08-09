@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "enchantlib-examplemod",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "EnchantLib Example Mod",
   "description": "EnchantLib 官方示例模组，展示 API 的完整用法",
   "authors": ["liluo23"],

@@ -72,7 +72,7 @@ dependencies {
 	// Fabric Events Interaction v0（enchantlib 钩子补全传递依赖）
 	implementation ":fabric-events-interaction-v0-5.2.6:"
 
-	// EnchantLib 通过本地 jar 引入（需先构建前置，产出 enchantlib-26.2-1.0.0.jar 放入 libs/）
+	// EnchantLib 通过本地 jar 引入（需先构建前置，产出 enchantlib-26.2-1.0.1.jar 放入 libs/）
 	implementation ":enchantlib-${project.minecraft_version}-${project.enchantlib_version}:"
 }
 

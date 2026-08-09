@@ -5,8 +5,8 @@
 > The official example mod for EnchantLib, fully demonstrating EnchantLib API usage with 12 custom enchantments. Can be used directly as a mod development template.
 
 - **Mod ID**: `enchantlib-examplemod`
-- **Version**: 1.0.0
-- **Dependencies**: Minecraft 26.2 · Fabric Loader ≥ 0.19.3 · Fabric API · **EnchantLib ≥ 0.1.0**
+- **Version**: 1.0.1
+- **Dependencies**: Minecraft 26.2 · Fabric Loader ≥ 0.19.3 · Fabric API · **EnchantLib ≥ 1.0.1**
 - **License**: MIT
 
 ---
@@ -88,7 +88,7 @@ This project is a standalone Fabric mod project. You need to first build the pre
 ```bash
 git clone <enchantlib-repo>
 cd enchantlib
-.\gradlew build                   # produces build/libs/enchantlib-26.2-1.0.0.jar
+.\gradlew build                   # produces build/libs/enchantlib-26.2-1.0.1.jar
 ```
 
 The Fabric API local jars required by EnchantLib's build are described in the prerequisite repo's README.
@@ -99,7 +99,7 @@ Copy the following jars to this project's `libs/` directory:
 
 ```
 libs/
-  enchantlib-26.2-1.0.0.jar       # output of the previous step
+  enchantlib-26.2-1.0.1.jar       # output of the previous step
   fabric-api-26.2.jar              # Fabric API runtime container (JarJar, embeds all submodules)
   fabric-api-base-2.0.4.jar        # compile class source (transitive dependency of EnchantLib API)
   fabric-command-api-v2-3.1.0.jar
@@ -118,12 +118,12 @@ These jars can be extracted from the Fabric API `0.155.2+26.2` release package (
 cd example-mod
 .\gradlew runServer               # start the example mod server
 .\gradlew runClient               # start the example mod client (connecting to local server)
-.\gradlew build                   # produces build/libs/enchantlib-examplemod-1.0.0.jar
+.\gradlew build                   # produces build/libs/enchantlib-examplemod-1.0.1.jar
 ```
 
 After the server starts, players receive the resource pack automatically upon joining (enchantment localization names). Use `/enchantlib list` to view all 12 enchantments, and `/enchantlib give <id> [level]` to enchant the held item directly for testing.
 
-The packaged artifact `enchantlib-examplemod-1.0.0.jar` must be placed in the server's `mods/` directory alongside `enchantlib-26.2-1.0.0.jar`.
+The packaged artifact `enchantlib-examplemod-1.0.1.jar` must be placed in the server's `mods/` directory alongside `enchantlib-26.2-1.0.1.jar`.
 
 ---
 
@@ -154,8 +154,8 @@ liluo23 · MIT License
 > EnchantLib 官方示例模组,用 12 个自定义附魔完整展示 EnchantLib API 的用法,可直接作为模组开发模板。
 
 - **Mod ID**:`enchantlib-examplemod`
-- **版本**:1.0.0
-- **依赖**:Minecraft 26.2 · Fabric Loader ≥ 0.19.3 · Fabric API · **EnchantLib ≥ 0.1.0**
+- **版本**:1.0.1
+- **依赖**:Minecraft 26.2 · Fabric Loader ≥ 0.19.3 · Fabric API · **EnchantLib ≥ 1.0.1**
 - **许可证**:MIT
 
 ---
@@ -237,7 +237,7 @@ examplemod/
 ```bash
 git clone <enchantlib-repo>
 cd enchantlib
-.\gradlew build                   # 产出 build/libs/enchantlib-26.2-1.0.0.jar
+.\gradlew build                   # 产出 build/libs/enchantlib-26.2-1.0.1.jar
 ```
 
 EnchantLib 构建所需的 Fabric API 本地 jar 见前置仓库 README 说明。
@@ -248,7 +248,7 @@ EnchantLib 构建所需的 Fabric API 本地 jar 见前置仓库 README 说明�
 
 ```
 libs/
-  enchantlib-26.2-1.0.0.jar       # 上一步构建产出
+  enchantlib-26.2-1.0.1.jar       # 上一步构建产出
   fabric-api-26.2.jar              # Fabric API 运行时容器(JarJar,内嵌全部子模块)
   fabric-api-base-2.0.4.jar        # 编译类源(EnchantLib API 传递依赖)
   fabric-command-api-v2-3.1.0.jar
@@ -267,12 +267,12 @@ libs/
 cd example-mod
 .\gradlew runServer               # 启动示例 Mod 服务端
 .\gradlew runClient               # 启动示例 Mod 客户端(连本地服务端)
-.\gradlew build                   # 产出 build/libs/enchantlib-examplemod-1.0.0.jar
+.\gradlew build                   # 产出 build/libs/enchantlib-examplemod-1.0.1.jar
 ```
 
 服务端启动后,玩家加入即自动获得资源包(附魔本地化名称)。可用 `/enchantlib list` 查看全部 12 个附魔,`/enchantlib give <id> [level]` 手持物品直接附魔测试。
 
-打包产物 `enchantlib-examplemod-1.0.0.jar` 需与 `enchantlib-26.2-1.0.0.jar` 一并放入服务端 `mods/` 目录。
+打包产物 `enchantlib-examplemod-1.0.1.jar` 需与 `enchantlib-26.2-1.0.1.jar` 一并放入服务端 `mods/` 目录。
 
 ---
 
