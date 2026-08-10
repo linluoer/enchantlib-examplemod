@@ -5,7 +5,7 @@
 > The official example mod for EnchantLib, fully demonstrating EnchantLib API usage with 12 custom enchantments. Can be used directly as a mod development template.
 
 - **Mod ID**: `enchantlib-examplemod`
-- **Version**: 1.0.1
+- **Version**: 1.0.2
 - **Dependencies**: Minecraft 26.2 · Fabric Loader ≥ 0.19.3 · Fabric API · **EnchantLib ≥ 1.0.1**
 - **License**: MIT
 
@@ -118,12 +118,12 @@ These jars can be extracted from the Fabric API `0.155.2+26.2` release package (
 cd example-mod
 .\gradlew runServer               # start the example mod server
 .\gradlew runClient               # start the example mod client (connecting to local server)
-.\gradlew build                   # produces build/libs/enchantlib-examplemod-1.0.1.jar
+.\gradlew build                   # produces build/libs/enchantlib-examplemod-1.0.2.jar
 ```
 
 After the server starts, players receive the resource pack automatically upon joining (enchantment localization names). Use `/enchantlib list` to view all 12 enchantments, and `/enchantlib give <id> [level]` to enchant the held item directly for testing.
 
-The packaged artifact `enchantlib-examplemod-1.0.1.jar` must be placed in the server's `mods/` directory alongside `enchantlib-26.2-1.0.1.jar`.
+The packaged artifact `enchantlib-examplemod-1.0.2.jar` must be placed in the server's `mods/` directory alongside `enchantlib-26.2-1.0.1.jar`.
 
 ---
 
@@ -154,7 +154,7 @@ liluo23 · MIT License
 > EnchantLib 官方示例模组,用 12 个自定义附魔完整展示 EnchantLib API 的用法,可直接作为模组开发模板。
 
 - **Mod ID**:`enchantlib-examplemod`
-- **版本**:1.0.1
+- **版本**:1.0.2
 - **依赖**:Minecraft 26.2 · Fabric Loader ≥ 0.19.3 · Fabric API · **EnchantLib ≥ 1.0.1**
 - **许可证**:MIT
 
@@ -267,12 +267,12 @@ libs/
 cd example-mod
 .\gradlew runServer               # 启动示例 Mod 服务端
 .\gradlew runClient               # 启动示例 Mod 客户端(连本地服务端)
-.\gradlew build                   # 产出 build/libs/enchantlib-examplemod-1.0.1.jar
+.\gradlew build                   # 产出 build/libs/enchantlib-examplemod-1.0.2.jar
 ```
 
 服务端启动后,玩家加入即自动获得资源包(附魔本地化名称)。可用 `/enchantlib list` 查看全部 12 个附魔,`/enchantlib give <id> [level]` 手持物品直接附魔测试。
 
-打包产物 `enchantlib-examplemod-1.0.1.jar` 需与 `enchantlib-26.2-1.0.1.jar` 一并放入服务端 `mods/` 目录。
+打包产物 `enchantlib-examplemod-1.0.2.jar` 需与 `enchantlib-26.2-1.0.1.jar` 一并放入服务端 `mods/` 目录。
 
 ---
 

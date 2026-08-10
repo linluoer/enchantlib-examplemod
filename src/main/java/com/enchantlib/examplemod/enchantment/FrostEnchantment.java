@@ -234,7 +234,7 @@ public final class FrostEnchantment {
 
 	/**
 	 * 冰霜视觉 tick 回调:每 tick 更新冰方块展示实体的位置(跟随目标身体中心原点)与
-	 * 自转(每块绕各自随机轴旋转),duration 到期或目标移除后 discard 所有展示实体。
+	 * 自转(每块绕各自随机轴旋转),duration 到期、目标移除或死亡(health≤0)后 discard 所有展示实体。
 	 *
 	 * <p>此回调注册到全局 {@link EnchantLibEvents#LIVING_ENTITY_TICK},对所有 LivingEntity 触发,
 	 * 但通过 {@link #FROST_VISUALS} 快速过滤无视觉的目标(未命中则立即返回)。</p>
@@ -246,7 +246,7 @@ public final class FrostEnchantment {
 			return;
 		}
 		int currentTick = event.tickCount();
-		if (currentTick >= visual.endTick || entity.isRemoved()) {
+		if (currentTick >= visual.endTick || entity.isRemoved() || entity.isDeadOrDying()) {
 			for (IceDisplay ice : visual.displays) {
 				if (!ice.display.isRemoved()) {
 					ice.display.discard();
