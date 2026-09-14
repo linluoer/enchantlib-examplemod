@@ -5,6 +5,9 @@ build/
 out/
 classes/
 
+# build-logic 插件的本地编译输出（Eclipse/VSCode Java 扩展生成）
+build-logic/bin/
+
 # IDE — IntelliJ IDEA
 .idea/
 *.iml

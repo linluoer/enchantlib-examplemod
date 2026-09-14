@@ -1,4 +1,4 @@
-﻿{
+{
   "enchantment.enchantlib_examplemod.undead_disguise": "亡灵伪装",
   "enchantment.enchantlib_examplemod.aquatic_disguise": "深海伪装",
   "enchantment.enchantlib_examplemod.illager_disguise": "灾厄伪装",
@@ -10,5 +10,17 @@
   "enchantment.enchantlib_examplemod.silent_pact": "静默契约",
   "enchantment.enchantlib_examplemod.heartburn": "焚心",
   "enchantment.enchantlib_examplemod.echo_mark": "音痕",
-  "enchantment.enchantlib_examplemod.frost": "冰霜附魔"
+  "enchantment.enchantlib_examplemod.frost": "冰霜附魔",
+  "enchantment.enchantlib_examplemod.auto_smelt.desc": "破坏方块直接掉落熔炼产物，无熔炼配方的物品保持原样",
+  "enchantment.enchantlib_examplemod.undead_disguise.desc": "穿戴时被判定为亡灵生物，亡灵类怪物不会主动攻击你",
+  "enchantment.enchantlib_examplemod.aquatic_disguise.desc": "穿戴时被判定为水生生物，水生怪物不会主动攻击你",
+  "enchantment.enchantlib_examplemod.illager_disguise.desc": "穿戴时被判定为灾厄村民，灾厄类怪物不会主动攻击你",
+  "enchantment.enchantlib_examplemod.arthropod_disguise.desc": "穿戴时被判定为节肢生物，节肢类怪物不会主动攻击你",
+  "enchantment.enchantlib_examplemod.slime_slayer.desc": "对史莱姆、岩浆怪等立方体生物造成额外伤害，击杀时向周围同类溅射",
+  "enchantment.enchantlib_examplemod.executioner.desc": "目标血量高于阈值时伤害降低，低于阈值时最多提升 50%，阈值与幅度随等级提升",
+  "enchantment.enchantlib_examplemod.retribution.desc": "受击后 5 秒内，下一次攻击附加 30%/50% 伤害（随等级提升）",
+  "enchantment.enchantlib_examplemod.silent_pact.desc": "压制自身自然回血，改为击杀敌人时恢复 2×等级 点生命",
+  "enchantment.enchantlib_examplemod.heartburn.desc": "攻击使目标焚心：每秒受到其最大生命 1%×(1+等级) 的魔法伤害，持续且可刷新；与火焰附加互斥",
+  "enchantment.enchantlib_examplemod.echo_mark.desc": "箭命中标记目标 4 秒，标记期间再次受击即引爆，造成已损失生命 50% 的魔法伤害",
+  "enchantment.enchantlib_examplemod.frost.desc": "攻击使目标缓慢 I/II（3 秒 + 1 秒/级），伴随旋转冰晶与雪花粒子"
 }

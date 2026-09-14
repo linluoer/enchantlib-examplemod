@@ -2,6 +2,8 @@ pluginManagement {
 	repositories {
 		gradlePluginPortal()
 		mavenCentral()
+		// CurseGradle（de.maxhenkel.cursegradle）未发布到 Gradle 插件门户，走作者自有 Maven
+		maven { url 'https://maven.maxhenkel.de/releases' }
 		exclusiveContent {
 			forRepository {
 				maven {

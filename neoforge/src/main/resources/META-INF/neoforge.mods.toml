@@ -7,6 +7,9 @@ modId="${mod_id}"
 version="${version}"
 displayName="${mod_name}"
 authors="${mod_author}"
+logoFile="icon.png"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/enchantlib-example"
+issueTrackerURL="https://github.com/linluoer/enchantlib-examplemod/issues"
 description='''${description}'''
 
 [[dependencies.${mod_id}]]

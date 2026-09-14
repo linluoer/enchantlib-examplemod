@@ -37,9 +37,4 @@ tasks.named('javadoc', Javadoc).configure {
 	source(configurations.commonJava)
 }
 
-tasks.named('sourcesJar', Jar) {
-	dependsOn(configurations.commonJava)
-	from(configurations.commonJava)
-	dependsOn(configurations.commonResources)
-	from(configurations.commonResources)
-}
+// 按约定（2026-09-12）不再产出 -sources.jar / -javadoc.jar，sourcesJar 任务已随 withSourcesJar() 移除

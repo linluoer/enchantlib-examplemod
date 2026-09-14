@@ -4,13 +4,20 @@ plugins {
 }
 
 base {
-	archivesName = "${mod_id}-${project.name}-${minecraft_version}"
+	// jar 文件名 = <mod_id>-<version>-<loader>-<minecraft_version>
+	// 例：enchantlib_examplemod-1.1.2-fabric-26.2.jar（2026-09-14 对齐 §4.4.2 命名规则）
+	archivesName = "${mod_id}-${version}-${project.name}-${minecraft_version}"
+}
+
+// Gradle 默认会在 archivesName 后再追加 -<version>；版本已含在 archivesName 里，
+// 这里清空 archiveVersion 防止出现双版本号。
+tasks.withType(Jar).configureEach {
+	archiveVersion = ""
 }
 
 java {
 	toolchain.languageVersion = JavaLanguageVersion.of(java_version)
-	withSourcesJar()
-	withJavadocJar()
+	// 按约定（2026-09-12）默认不再产出 -sources.jar / -javadoc.jar
 }
 
 // Java 25 的 javadoc 默认开启 doclint 严格校验，本项目源码注释为中文且并非所有成员都带
@@ -74,7 +81,9 @@ processResources {
 publishing {
 	publications {
 		register('mavenJava', MavenPublication) {
-			artifactId base.archivesName.get()
+			// maven 坐标保持不含版本号（<mod_id>-<loader>-<minecraft_version>），
+			// 版本只体现在 jar 文件名与 version 属性里
+			artifactId "${mod_id}-${project.name}-${minecraft_version}"
 			from components.java
 		}
 	}
