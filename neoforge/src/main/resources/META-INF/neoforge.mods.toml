@@ -1,0 +1,38 @@
+# 26.3 起不再写 modLoader / loaderVersion（NeoForge 只支持 javafml，两个字段已降级为
+# 可选、默认不限版本）。见《AI模组制作（通用文档）》§2.2。
+license="${license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${version}"
+displayName="${mod_name}"
+authors="${mod_author}"
+# 26.3 的 NeoForge 模组列表把方形图标与宽横幅拆开：列表里的方形小图标读 `iconFile`，
+# 详情面板的宽横幅读 `bannerFile`（两者都缺才回退 `logoFile`，且用 logoFile 会记一条
+# "deprecated property" 加载警告）。本模组只有 128×128 方形图标、没有宽横幅，
+# 故只声明 iconFile，让图标显示在左侧列表而不是详情大图。
+iconFile="icon.png"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/enchantlib-example"
+issueTrackerURL="https://github.com/linluoer/enchantlib-examplemod/issues"
+description='''${description}'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neoforge_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="enchantlib"
+    type="required"
+    versionRange="[1.2.0,)"
+    ordering="BEFORE"
+    side="BOTH"

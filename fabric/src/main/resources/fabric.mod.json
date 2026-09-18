@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${description}",
+  "authors": [
+    "${mod_author}"
+  ],
+  "license": "${license}",
+  "icon": "icon.png",
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/enchantlib-example",
+    "issues": "https://github.com/linluoer/enchantlib-examplemod/issues"
+  },
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=${fabric_loader_version}",
+    "fabric-api": "*",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=${java_version}",
+    "enchantlib": ">=1.2.0"
+  },
+  "entrypoints": {
+    "main": [
+      "com.enchantlib.examplemod.fabric.ExampleModFabric"
+    ],
+    "enchantlib:enchantments": [
+      "com.enchantlib.examplemod.ExampleModEnchantments"
+    ]
+  }
+}
