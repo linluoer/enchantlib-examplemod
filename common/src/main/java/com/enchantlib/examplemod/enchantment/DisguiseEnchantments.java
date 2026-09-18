@@ -50,7 +50,7 @@ public final class DisguiseEnchantments {
 
 	public static void register(EnchantmentRegistrar registrar) {
 		registrar.register(EnchantmentBuilder.create(UNDEAD_DISGUISE_ID)
-			.description("Undead Disguise")
+			.description("亡灵伪装")
 			.supportedItems("#minecraft:enchantable/head_armor")
 			.weight(5).maxLevel(1)
 			.minCost(5, 8).maxCost(20, 8).anvilCost(2)
@@ -58,7 +58,7 @@ public final class DisguiseEnchantments {
 			.slots("head"));
 
 		registrar.register(EnchantmentBuilder.create(AQUATIC_DISGUISE_ID)
-			.description("Aquatic Disguise")
+			.description("深海伪装")
 			.supportedItems("#minecraft:enchantable/head_armor")
 			.weight(5).maxLevel(1)
 			.minCost(5, 8).maxCost(20, 8).anvilCost(2)
@@ -66,7 +66,7 @@ public final class DisguiseEnchantments {
 			.slots("head"));
 
 		registrar.register(EnchantmentBuilder.create(ILLAGER_DISGUISE_ID)
-			.description("Illager Disguise")
+			.description("灾厄伪装")
 			.supportedItems("#minecraft:enchantable/head_armor")
 			.weight(5).maxLevel(1)
 			.minCost(5, 8).maxCost(20, 8).anvilCost(2)
@@ -74,7 +74,7 @@ public final class DisguiseEnchantments {
 			.slots("head"));
 
 		registrar.register(EnchantmentBuilder.create(ARTHROPOD_DISGUISE_ID)
-			.description("Arthropod Disguise")
+			.description("节肢伪装")
 			.supportedItems("#minecraft:enchantable/head_armor")
 			.weight(5).maxLevel(1)
 			.minCost(5, 8).maxCost(20, 8).anvilCost(2)

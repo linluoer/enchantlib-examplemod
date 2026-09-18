@@ -37,7 +37,7 @@ public final class RetributionEnchantment {
 
 	public static void register(EnchantmentRegistrar registrar) {
 		registrar.register(EnchantmentBuilder.create(RETRIBUTION_ID)
-			.description("Retribution")
+			.description("回敬")
 			.supportedItems("#minecraft:enchantable/sharp_weapon")
 			.weight(3).maxLevel(2)
 			.minCost(10, 10).maxCost(40, 10).anvilCost(4)

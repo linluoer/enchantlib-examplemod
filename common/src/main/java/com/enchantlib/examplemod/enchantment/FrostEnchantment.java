@@ -72,7 +72,7 @@ public final class FrostEnchantment {
 
 	public static void register(EnchantmentRegistrar registrar) {
 		registrar.register(EnchantmentBuilder.create(FROST_ID)
-			.description("Frost")
+			.description("冰霜附魔")
 			.supportedItems("#minecraft:enchantable/sharp_weapon")
 			.weight(3).maxLevel(2)
 			.minCost(8, 8).maxCost(30, 8).anvilCost(4)

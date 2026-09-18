@@ -31,7 +31,7 @@ public final class SlimeSlayerEnchantment {
 
 	public static void register(EnchantmentRegistrar registrar) {
 		registrar.register(EnchantmentBuilder.create(SLIME_SLAYER_ID)
-			.description("Slime Slayer")
+			.description("粘液杀手")
 			.supportedItems("#minecraft:enchantable/sharp_weapon")
 			.weight(5).maxLevel(5)
 			.minCost(5, 8).maxCost(25, 8).anvilCost(2)

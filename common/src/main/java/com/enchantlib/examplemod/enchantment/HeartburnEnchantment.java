@@ -42,7 +42,7 @@ public final class HeartburnEnchantment {
 
 	public static void register(EnchantmentRegistrar registrar) {
 		registrar.register(EnchantmentBuilder.create(HEARTBURN_ID)
-			.description("Heartburn")
+			.description("焚心")
 			.supportedItems("#minecraft:enchantable/sharp_weapon")
 			.weight(2).maxLevel(2)
 			.minCost(10, 10).maxCost(40, 10).anvilCost(4)

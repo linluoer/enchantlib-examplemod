@@ -32,7 +32,7 @@ public final class SilentPactEnchantment {
 
 	public static void register(EnchantmentRegistrar registrar) {
 		registrar.register(EnchantmentBuilder.create(SILENT_PACT_ID)
-			.description("Silent Pact")
+			.description("静默契约")
 			.supportedItems("#minecraft:enchantable/chest_armor")
 			.weight(2).maxLevel(2)
 			.minCost(10, 10).maxCost(40, 10).anvilCost(6)

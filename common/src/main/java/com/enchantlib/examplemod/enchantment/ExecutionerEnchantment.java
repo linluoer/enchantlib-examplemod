@@ -27,7 +27,7 @@ public final class ExecutionerEnchantment {
 
 	public static void register(EnchantmentRegistrar registrar) {
 		registrar.register(EnchantmentBuilder.create(EXECUTIONER_ID)
-			.description("Executioner")
+			.description("处刑人")
 			.supportedItems("#minecraft:enchantable/sharp_weapon")
 			.weight(5).maxLevel(3)
 			.minCost(8, 8).maxCost(30, 8).anvilCost(4)

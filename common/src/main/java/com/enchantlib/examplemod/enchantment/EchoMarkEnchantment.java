@@ -37,7 +37,7 @@ public final class EchoMarkEnchantment {
 
 	public static void register(EnchantmentRegistrar registrar) {
 		registrar.register(EnchantmentBuilder.create(ECHO_MARK_ID)
-			.description("Echo Mark")
+			.description("音痕")
 			.supportedItems("#minecraft:enchantable/bow")
 			.weight(3).maxLevel(2)
 			.minCost(8, 8).maxCost(30, 8).anvilCost(4)

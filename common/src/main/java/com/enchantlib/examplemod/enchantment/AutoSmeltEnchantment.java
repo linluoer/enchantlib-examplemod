@@ -29,7 +29,7 @@ public final class AutoSmeltEnchantment {
 
 	public static void register(EnchantmentRegistrar registrar) {
 		registrar.register(EnchantmentBuilder.create(AUTO_SMELT_ID)
-			.description("Auto Smelt")
+			.description("自动烧炼")
 			.supportedItems("#minecraft:enchantable/mining")
 			.weight(2).maxLevel(1)
 			.minCost(15, 0).maxCost(65, 0).anvilCost(8)
